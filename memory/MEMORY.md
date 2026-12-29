@@ -7,6 +7,8 @@
 - [WhatsApp tono personal](feedback_whatsapp_tono_personal.md) — al grupo de alumnos escribir como mensaje real, sin formato de IA/post; guardar estructura para Instagram/ClassPass
 - [Riot Conditioning launch](project_riot_conditioning_launch.md) — nombre, horarios (lun-jue 9:00, sáb 10:15/11:20), precios y sparring gratis de sábado (12:30-13:30, cupo 6)
 - [Plan Funcional: estructura de clase](project_plan_funcional_estructura_clase.md) — Calentamiento/Base (fuerza, foco mensual)/Boxeo al final por ruido desde 9:40; lista de implementos
-- [Riot rebrand 2026 decisions](project_riot_rebrand_2026_decisions.md) — palette kept, star+hexagon halo, 3 lockups, no kanji, no AI illustration; still in evaluation (see CLAUDE.md §15)
+- [Riot rebrand 2026 decisions](project_riot_rebrand_2026_decisions.md) — palette kept, star+hexagon halo, 3 lockups, no kanji, no AI illustration; dic 2026: opción 03 + letra 01, idea ">>", eslogan "Desbloquea otro nivel", logo lo hace su pareja; still in evaluation (see CLAUDE.md §15)
 - [Nombres de planes de boxeo](project_nombres_planes_boxeo.md) — Clase de prueba Boxeo, Plan Boxeo Económico/Completo, a tu medida, sparring, personalizada; "Dojo" y "Fundamentos" ya no son nombres de plan
 - [Memoria en el repo](reference_memoria_en_repo.md) — memory/ del repo privado CamiCruiser/riot es la única copia (junction); Claude la lee, la alimenta y sube cambios solo
+- [Dojo Los Ángeles](project_dojo_los_angeles.md) — plan dic 2026: parcela 0,5 ha + casa + galpón-gimnasio con sectores separados; revisar lo legal antes de comprar
+- [Ropa Riot con Roly](project_ropa_riot_roly.md) — cotización de estampado dic 2026; favorita Roly Bull oversize; tenida COACH para Pablo, Camila y Anais (nueva coach en Santiago)

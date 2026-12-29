@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 25a625e5-0cd0-4ec5-a2df-ced542691196
-  modified: 2026-09-23T16:47:21.415Z
+  modified: 2026-12-21T21:01:04.415Z
 ---
 
 Camila's brother Giovanni produced three brand-territory explorations (Urban Core, Anime Fusion, Data Driven) for a Riot rebrand. After a comparison against [[hexagono_de_combate_attributes]] and the CLAUDE.md brand doc, decisions were made:
@@ -23,6 +23,12 @@ Camila's brother Giovanni produced three brand-territory explorations (Urban Cor
 - **Instagram content mix going forward**: tutorial reels, written-info reels, educational carousels (e.g. "qué es el sparring", "fighting IQ" — a format Riot's Instagram had already run before and is reviving), real photos, testimonials.
 - **"Somos gamer" is a core identity confirmation** — not just a content style choice. The actual in-app combat-profile screen (a real screenshot Camila shared) is heavily RPG/gacha-game-coded: rarity tiers (e.g. "RARA"), named archetypes (e.g. "Aplastador" with a flavor line and effectiveness matrix — "Efectivo vs" / "Desventaja vs" against other archetypes, like a fighting-game matchup chart), level + XP bar, "Dominios" per attribute with a "Líder" tag, medals. This is closer to a character-select/gacha profile than a generic fitness-analytics dashboard — stronger differentiator than the "Data Driven" board's corporate-dashboard look, and should anchor the visual direction more than plain "data visualization."
 - **Naming note**: CLAUDE.md section 7.5 calls this system the "Riotdex." Camila said as of this conversation "ya no hay Riotdex, ahora aparece diferente" (colloquially calling it a "pokedex" herself) — the in-app name for this screen has changed from what's documented; confirm the current name with Camila before citing "Riotdex" as current terminology.
+
+**Actualización 2026-12-21 (ideas nuevas, aún en evaluación):** la pareja de Camila (ingeniería informática) va a hacer el nuevo logo, con un brief enviado por WhatsApp o correo. Sobre una lámina de tres opciones (01 Wordmark atlético, 02 Geométrico angular, 03 Segmentado / Level Up):
+- Le gusta la 03; la letra de la 01 también está bien. Le gusta la R sola.
+- Idea nueva: dos signos mayor/menor (interpretado como ">>") para evocar subida de nivel. Camila no ha dicho si reemplaza a la estrella de 6 puntas o convive con ella.
+- Eslogan: "Desbloquea otro nivel". El nombre es siempre "Riot Boxing Club".
+- La lámina usa rojo #E10600 y crema #F4EDE1; el rojo documentado es #E53035. Falta elegir.
 
 **Why**: Camila is redesigning Riot's visual identity with her brother Giovanni as the designer; these are the decisions that came out of walking through his three proposals against what's already documented and already built.
 
