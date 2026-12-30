@@ -12,3 +12,4 @@
 - [Memoria en el repo](reference_memoria_en_repo.md) — memory/ del repo privado CamiCruiser/riot es la única copia (junction); Claude la lee, la alimenta y sube cambios solo
 - [Dojo Los Ángeles](project_dojo_los_angeles.md) — plan dic 2026: parcela 0,5 ha + casa + galpón-gimnasio con sectores separados; revisar lo legal antes de comprar
 - [Ropa Riot con Roly](project_ropa_riot_roly.md) — cotización de estampado dic 2026; favorita Roly Bull oversize; tenida COACH para Pablo, Camila y Anais (nueva coach en Santiago)
+- [Tu Esquina, analizador de combate](project_tu_esquina_analizador.md) — herramienta de Pablo en la web: video → partitura e informe; límites que no hay que sobreprometer en posts
